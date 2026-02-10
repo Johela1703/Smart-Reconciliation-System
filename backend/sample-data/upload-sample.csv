@@ -1,0 +1,16 @@
+Transaction ID,Amount,Reference Number,Date,Description
+TXN001,1500.00,REF2024001,2024-01-15,Payment for Invoice 001
+TXN002,2750.50,REF2024002,2024-01-16,Service charge
+TXN003,890.25,REF2024003,2024-01-17,Refund processed
+TXN004,3200.00,REF2024004,2024-01-18,Monthly subscription
+TXN005,1265.00,REF2024005,2024-01-19,Product purchase - slight variance
+TXN021,1800.00,REF2024021,2024-02-04,New transaction not in system
+TXN007,675.30,REF2024007,2024-01-21,Shipping charges
+TXN008,2100.00,REF2024008,2024-01-22,License renewal
+TXN009,3900.00,REF2024009,2024-01-23,Project payment - amount variance
+TXN010,920.00,REF2024010,2024-01-24,Support services
+TXN022,2500.00,REF2024022,2024-02-05,Another new transaction
+TXN012,2900.00,REF2024012,2024-01-26,Equipment purchase
+TXN013,1100.50,REF2024013,2024-01-27,Maintenance fee
+TXN014,5200.00,REF2024014,2024-01-28,Annual contract
+TXN015,780.75,REF2024015,2024-01-29,Processing fee
