@@ -80,7 +80,7 @@ npm run dev
 
 **Terminal 2 - Frontend:**
 \`\`\`bash
-cd frontend
+cd docs
 npm run dev
 # App runs on http://localhost:3000
 \`\`\`

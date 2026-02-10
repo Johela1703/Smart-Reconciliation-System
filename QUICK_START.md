@@ -115,7 +115,7 @@ mongosh
 ```bash
 # Re-install dependencies
 cd backend && npm install
-cd frontend && npm install
+cd docs && npm install
 ```
 
 ## Next Steps
