@@ -52,7 +52,6 @@ Smart Reconciliation & Audit System/
 │   ├── package.json                  # Backend dependencies
 │   └── server.js                     # Entry point
 │
-├── frontend/                         # React + Vite Frontend
 ├── docs/                         # React + Vite Frontend
 │   ├── src/
 │   │   ├── components/               # React components
