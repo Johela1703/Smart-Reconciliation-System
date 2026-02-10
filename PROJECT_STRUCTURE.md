@@ -53,6 +53,7 @@ Smart Reconciliation & Audit System/
 │   └── server.js                     # Entry point
 │
 ├── frontend/                         # React + Vite Frontend
+├── docs/                         # React + Vite Frontend
 │   ├── src/
 │   │   ├── components/               # React components
 │   │   │   └── Layout.jsx            # Main layout with navigation

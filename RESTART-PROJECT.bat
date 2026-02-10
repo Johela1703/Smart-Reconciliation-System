@@ -22,7 +22,7 @@ timeout /t 3 /nobreak >nul
 
 echo.
 echo Starting Frontend Server...
-start "Frontend Server" cmd /k "cd /d "%~dp0frontend" && node node_modules/vite/bin/vite.js"
+start "Frontend Server" cmd /k "cd /d "%~dp0docs" && node node_modules/vite/bin/vite.js"
 
 echo.
 echo ========================================

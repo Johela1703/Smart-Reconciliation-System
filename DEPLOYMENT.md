@@ -32,7 +32,7 @@ npm install
 npm run dev
 
 # Frontend (in another terminal)
-cd frontend
+cd docs
 npm install
 npm run dev
 \`\`\`
@@ -126,7 +126,7 @@ sudo cp .env.example .env
 sudo nano .env  # Edit with production values
 
 # Frontend setup
-cd ../frontend
+cd ../docs
 sudo npm install
 sudo npm run build  # Creates production build
 
@@ -147,7 +147,7 @@ server {
 
     # Frontend
     location / {
-        root /var/www/reconciliation/frontend/dist;
+        root /var/www/reconciliation/docs/dist;
         try_files $uri $uri/ /index.html;
     }
 
@@ -206,7 +206,7 @@ CMD ["node", "server.js"]
 
 **Frontend Dockerfile:**
 \`\`\`dockerfile
-# frontend/Dockerfile
+# docs/Dockerfile
 FROM node:18-alpine as build
 
 WORKDIR /app
@@ -284,7 +284,7 @@ services:
       - ./backend/uploads:/app/uploads
 
   frontend:
-    build: ./frontend
+    build: ./docs
     container_name: reconciliation-frontend
     restart: always
     ports:
@@ -339,8 +339,8 @@ services:
   - type: web
     name: reconciliation-frontend
     env: static
-    buildCommand: cd frontend && npm install && npm run build
-    staticPublishPath: frontend/dist
+    buildCommand: cd docs && npm install && npm run build
+    staticPublishPath: docs/dist
     routes:
       - type: rewrite
         source: /api/*

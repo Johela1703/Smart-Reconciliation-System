@@ -14,7 +14,7 @@ cd backend
 npm install
 
 # Frontend (new terminal)
-cd frontend
+cd docs
 npm install
 ```
 
@@ -53,7 +53,7 @@ npm run dev
 
 **Terminal 2 - Frontend:**
 ```bash
-cd frontend
+cd docs
 npm run dev
 ```
 
